@@ -1,0 +1,11 @@
+[project]
+name = "tiny-transformer-from-scratch"
+version = "0.1.0"
+description = "A dependency-free tiny Transformer implementation built from first principles."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+keywords = ["transformer", "attention", "machine-learning", "from-scratch"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
